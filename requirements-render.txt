@@ -1,11 +1,11 @@
 # Runtime dependencies for the hosted dashboard (no pipeline stack: no duckdb, yfinance, vader, scipy).
 # Pinned to the latest releases on PyPI that the tests and the serve check in CI pass on.
 # NumPy 2.5 needs Python 3.12 or newer, so older interpreters keep 2.4.
-pandas==3.1.0
-numpy==2.5.4; python_version >= "3.12"
+pandas==3.1.1
+numpy==2.5.5; python_version >= "3.12"
 numpy==2.4.6; python_version < "3.12"
-pyarrow==26.0.0
-plotly==7.1.0
-dash==4.4.1
+pyarrow==26.0.1
+plotly==7.2.0
+dash==4.5.2
 dash-ag-grid==35.3.0
 gunicorn==26.2.0
